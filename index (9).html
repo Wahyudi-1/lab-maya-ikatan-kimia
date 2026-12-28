@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Ikatan Kimia: Ion, Kovalen, dan Logam</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div id="lab-stage" class="lab-stage" role="application" aria-label="Laboratorium Maya Ikatan Kimia">
+    <header class="stage-header">
+      <div class="header-meta">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <h1 class="header-title">Ikatan Kimia: Ion, Kovalen, dan Logam</h1>
+        <span id="progress-label" class="progress-pill" aria-live="polite">Langkah 1 dari 5: Laman Muka</span>
+      </div>
+      <div class="header-utils">
+        <button id="btn-audio-toggle" type="button" class="btn-util" aria-pressed="false" aria-label="Matikan atau aktifkan suara">Suara: Aktif</button>
+        <button id="btn-fullscreen" type="button" class="btn-util" aria-label="Tampilan layar penuh">Layar Penuh</button>
+      </div>
+    </header>
+
+    <main class="stage-body">
+      <!-- LAYAR 1: LAMAN MUKA (COVER BERSIH TANPA KREATOR & TANPA INFO KELAS) -->
+      <section class="screen screen-single cover-screen" data-screen="cover" aria-label="Laman Muka">
+        <div class="cover-layout">
+          <div class="cover-copy">
+            <span class="cover-badge">Laboratorium Maya Interaktif</span>
+            <h2 class="cover-title">Ikatan Kimia:<br><span>Ion, Kovalen, dan Logam</span></h2>
+            <p class="cover-lead">Jelajahi kaidah duplet dan oktet, susun struktur Lewis, uji kerapuhan kristal ion, amati kepolaran dan ikatan kovalen koordinasi, serta temukan rahasia lautan elektron pada logam secara interaktif.</p>
+            <div class="cover-highlights" aria-label="Topik eksperimen">
+              <span class="hl-chip">Lewis &amp; Oktet</span>
+              <span class="hl-chip">Ikatan Ion</span>
+              <span class="hl-chip">Kovalen &amp; Koordinasi</span>
+              <span class="hl-chip">Ikatan Logam</span>
+            </div>
+            <div class="cover-cta-row">
+              <button id="btn-start-lab" type="button" class="btn-primary btn-hero">Mulai Eksperimen</button>
+              <button type="button" class="btn-secondary btn-hero-alt" data-goto-step="panduan">Lihat Panduan &amp; Teori</button>
+            </div>
+          </div>
+          <div class="cover-visual" aria-hidden="true">
+            <svg viewBox="0 0 640 460" width="100%" height="100%" role="img" aria-label="Ilustrasi tiga jenis ikatan kimia">
+              <defs>
+                <radialGradient id="cvBg" cx="50%" cy="45%" r="60%">
+                  <stop offset="0%" stop-color="#0e4f6b"/>
+                  <stop offset="100%" stop-color="#091d36"/>
+                </radialGradient>
+                <radialGradient id="gBlue" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#93c5fd"/>
+                  <stop offset="65%" stop-color="#2563eb"/>
+                  <stop offset="100%" stop-color="#1e3a8a"/>
+                </radialGradient>
+                <radialGradient id="gGreen" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#86efac"/>
+                  <stop offset="65%" stop-color="#16a34a"/>
+                  <stop offset="100%" stop-color="#14532d"/>
+                </radialGradient>
+                <radialGradient id="gRed" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#fda4af"/>
+                  <stop offset="65%" stop-color="#e11d48"/>
+                  <stop offset="100%" stop-color="#881337"/>
+                </radialGradient>
+                <radialGradient id="gWhite" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="70%" stop-color="#cbd5e1"/>
+                  <stop offset="100%" stop-color="#64748b"/>
+                </radialGradient>
+                <radialGradient id="gGold" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#fde68a"/>
+                  <stop offset="65%" stop-color="#d97706"/>
+                  <stop offset="100%" stop-color="#78350f"/>
+                </radialGradient>
+              </defs>
+              <rect x="0" y="0" width="640" height="460" rx="22" fill="url(#cvBg)"/>
+              <g stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1.5" fill="none">
+                <polygon points="80,40 120,63 120,109 80,132 40,109 40,63"/>
+                <polygon points="160,86 200,109 200,155 160,178 120,155 120,109"/>
+                <polygon points="520,30 560,53 560,99 520,122 480,99 480,53"/>
+                <polygon points="560,310 600,333 600,379 560,402 520,379 520,333"/>
+                <polygon points="90,320 130,343 130,389 90,412 50,389 50,343"/>
+                <circle cx="320" cy="230" r="190" stroke-dasharray="6 8"/>
+              </g>
+              <!-- Klaster 1: Kisi Ionik NaCl (Kiri Atas) -->
+              <g transform="translate(36, 44)">
+                <rect x="0" y="0" width="182" height="196" rx="18" fill="#0f2948" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2"/>
+                <line x1="56" y1="68" x2="124" y2="68" stroke="#94a3b8" stroke-width="4" stroke-dasharray="5 4"/>
+                <line x1="56" y1="132" x2="124" y2="132" stroke="#94a3b8" stroke-width="4" stroke-dasharray="5 4"/>
+                <line x1="56" y1="68" x2="56" y2="132" stroke="#94a3b8" stroke-width="4" stroke-dasharray="5 4"/>
+                <line x1="124" y1="68" x2="124" y2="132" stroke="#94a3b8" stroke-width="4" stroke-dasharray="5 4"/>
+                <circle cx="56" cy="68" r="22" fill="url(#gBlue)"/>
+                <circle cx="124" cy="68" r="28" fill="url(#gGreen)"/>
+                <circle cx="56" cy="132" r="28" fill="url(#gGreen)"/>
+                <circle cx="124" cy="132" r="22" fill="url(#gBlue)"/>
+                <text x="56" y="74" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700" font-family="Arial, sans-serif">Na⁺</text>
+                <text x="124" y="74" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700" font-family="Arial, sans-serif">Cl⁻</text>
+                <text x="56" y="138" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700" font-family="Arial, sans-serif">Cl⁻</text>
+                <text x="124" y="138" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700" font-family="Arial, sans-serif">Na⁺</text>
+                <text x="91" y="182" text-anchor="middle" fill="#bae6fd" font-size="15" font-weight="700" font-family="Arial, sans-serif">IKATAN ION</text>
+              </g>
+              <!-- Klaster 2: Molekul Kovalen Polar H2O (Tengah Bawah) -->
+              <g transform="translate(212, 166)">
+                <rect x="0" y="0" width="218" height="248" rx="18" fill="#0f2948" fill-opacity="0.78" stroke="#f472b6" stroke-opacity="0.55" stroke-width="2"/>
+                <ellipse cx="109" cy="108" rx="82" ry="64" fill="#38bdf8" fill-opacity="0.16" stroke="#7dd3fc" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 4"/>
+                <line x1="109" y1="88" x2="54" y2="146" stroke="#e2e8f0" stroke-width="11" stroke-linecap="round"/>
+                <line x1="109" y1="88" x2="164" y2="146" stroke="#e2e8f0" stroke-width="11" stroke-linecap="round"/>
+                <circle cx="109" cy="88" r="36" fill="url(#gRed)"/>
+                <circle cx="54" cy="146" r="22" fill="url(#gWhite)"/>
+                <circle cx="164" cy="146" r="22" fill="url(#gWhite)"/>
+                <circle cx="94" cy="40" r="5" fill="#fde047"/>
+                <circle cx="124" cy="40" r="5" fill="#fde047"/>
+                <text x="109" y="95" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700" font-family="Arial, sans-serif">O</text>
+                <text x="54" y="153" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="700" font-family="Arial, sans-serif">H</text>
+                <text x="164" y="153" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="700" font-family="Arial, sans-serif">H</text>
+                <text x="155" y="64" fill="#fda4af" font-size="18" font-weight="700" font-family="Arial, sans-serif">δ⁻</text>
+                <text x="24" y="176" fill="#bae6fd" font-size="17" font-weight="700" font-family="Arial, sans-serif">δ⁺</text>
+                <text x="174" y="176" fill="#bae6fd" font-size="17" font-weight="700" font-family="Arial, sans-serif">δ⁺</text>
+                <text x="109" y="218" text-anchor="middle" fill="#fbcfe8" font-size="15" font-weight="700" font-family="Arial, sans-serif">IKATAN KOVALEN</text>
+                <text x="109" y="236" text-anchor="middle" fill="#cbd5e1" font-size="12" font-family="Arial, sans-serif">H₂O • Polar (μ ≠ 0)</text>
+              </g>
+              <!-- Klaster 3: Ikatan Logam (Kanan Atas) -->
+              <g transform="translate(422, 44)">
+                <rect x="0" y="0" width="182" height="196" rx="18" fill="#0f2948" fill-opacity="0.72" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="2"/>
+                <rect x="18" y="24" width="146" height="132" rx="12" fill="#38bdf8" fill-opacity="0.16"/>
+                <circle cx="56" cy="64" r="21" fill="url(#gGold)"/>
+                <circle cx="126" cy="64" r="21" fill="url(#gGold)"/>
+                <circle cx="56" cy="126" r="21" fill="url(#gGold)"/>
+                <circle cx="126" cy="126" r="21" fill="url(#gGold)"/>
+                <text x="56" y="70" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700" font-family="Arial, sans-serif">Mg²⁺</text>
+                <text x="126" y="70" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700" font-family="Arial, sans-serif">Mg²⁺</text>
+                <text x="56" y="132" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700" font-family="Arial, sans-serif">Mg²⁺</text>
+                <text x="126" y="132" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700" font-family="Arial, sans-serif">Mg²⁺</text>
+                <circle cx="30" cy="40" r="6" fill="#22d3ee"/>
+                <circle cx="91" cy="42" r="6" fill="#22d3ee"/>
+                <circle cx="152" cy="96" r="6" fill="#22d3ee"/>
+                <circle cx="91" cy="96" r="6" fill="#22d3ee"/>
+                <circle cx="28" cy="98" r="6" fill="#22d3ee"/>
+                <circle cx="91" cy="148" r="6" fill="#22d3ee"/>
+                <text x="91" y="182" text-anchor="middle" fill="#fde68a" font-size="15" font-weight="700" font-family="Arial, sans-serif">IKATAN LOGAM</text>
+              </g>
+              <!-- Garis penghubung konseptual -->
+              <path d="M 218 142 Q 250 142 268 166" stroke="#7dd3fc" stroke-width="2.5" stroke-dasharray="5 5" fill="none"/>
+              <path d="M 422 142 Q 392 142 374 166" stroke="#fde68a" stroke-width="2.5" stroke-dasharray="5 5" fill="none"/>
+              <rect x="44" y="294" width="144" height="104" rx="14" fill="#0f2948" fill-opacity="0.6" stroke="#38bdf8" stroke-opacity="0.3"/>
+              <text x="116" y="324" text-anchor="middle" fill="#e0f2fe" font-size="14" font-weight="700" font-family="Arial, sans-serif">Kaidah Oktet</text>
+              <text x="116" y="352" text-anchor="middle" fill="#fde047" font-size="22" font-weight="700" font-family="Arial, sans-serif">: Cl •</text>
+              <text x="116" y="378" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="Arial, sans-serif">Struktur Lewis 8 e⁻</text>
+              <rect x="454" y="294" width="144" height="104" rx="14" fill="#0f2948" fill-opacity="0.6" stroke="#38bdf8" stroke-opacity="0.3"/>
+              <text x="526" y="324" text-anchor="middle" fill="#e0f2fe" font-size="14" font-weight="700" font-family="Arial, sans-serif">Koordinasi</text>
+              <text x="526" y="354" text-anchor="middle" fill="#6ee7b7" font-size="20" font-weight="700" font-family="Arial, sans-serif">N → H⁺</text>
+              <text x="526" y="378" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="Arial, sans-serif">Donor PEB ke akseptor</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- LAYAR 2: PANDUAN & TEORI (5 SUB-HALAMAN BERPAGINASI) -->
+      <section class="screen" data-screen="panduan" hidden aria-label="Panduan dan Teori">
+        <!-- Hal 1 -->
+        <article class="subpage" data-subpage="0">
+          <div class="theory-grid">
+            <div class="theory-card">
+              <span class="tag-pill">Teori 1 • Kestabilan Atom</span>
+              <h2 class="section-heading">Kaidah Duplet, Oktet, dan Struktur Lewis</h2>
+              <p class="body-text">Atom cenderung mencapai kestabilan seperti gas mulia melalui konfigurasi elektron terluar terisi penuh:</p>
+              <ul class="clean-list">
+                <li><strong>Kaidah Duplet (2 e⁻):</strong> berlaku bagi atom ringan seperti H (konfigurasi 1 → 2) atau Li/Be dalam senyawanya.</li>
+                <li><strong>Kaidah Oktet (8 e⁻):</strong> atom mengisi kulit valensi menjadi 8 elektron dengan melepas, menerima, atau berbagi pasangan elektron.</li>
+                <li><strong>Struktur Lewis:</strong> menggambarkan elektron valensi sebagai titik atau silang di keempat sisi lambang unsur.</li>
+              </ul>
+              <div class="callout-info">
+                <strong>Kunci:</strong> Elektron tunggal lebih mudah dipasangkan, sedangkan <strong>PEB</strong> (pasangan elektron bebas) dapat memengaruhi bentuk molekul dan bertindak sebagai donor koordinasi.
+              </div>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 420 320" width="100%" height="100%" role="img" aria-label="Diagram struktur Lewis H, Na+, dan Cl-">
+                <rect x="6" y="6" width="408" height="308" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="210" y="38" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="700" font-family="Arial, sans-serif">Perbandingan Lewis Sebelum &amp; Sesudah Stabil</text>
+                <!-- Atom H -> H- -->
+                <rect x="22" y="60" width="376" height="68" rx="10" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+                <text x="42" y="99" fill="#0369a1" font-size="24" font-weight="700" font-family="Arial, sans-serif">H</text>
+                <circle cx="72" cy="91" r="6" fill="#0284c7"/>
+                <text x="115" y="100" fill="#0f172a" font-size="20" font-weight="700" font-family="Arial, sans-serif">→ +1 e⁻ →</text>
+                <rect x="234" y="70" width="60" height="48" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+                <text x="256" y="102" text-anchor="middle" fill="#0369a1" font-size="24" font-weight="700" font-family="Arial, sans-serif">H</text>
+                <circle cx="277" cy="87" r="5" fill="#0284c7"/>
+                <circle cx="277" cy="103" r="5" fill="#dc2626"/>
+                <text x="302" y="83" fill="#dc2626" font-size="16" font-weight="700" font-family="Arial, sans-serif">−</text>
+                <text x="348" y="99" text-anchor="middle" fill="#075985" font-size="14" font-weight="700" font-family="Arial, sans-serif">Duplet (2)</text>
+                <!-- Atom Na -> Na+ -->
+                <rect x="22" y="142" width="376" height="68" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+                <text x="40" y="182" fill="#1e3a8a" font-size="23" font-weight="700" font-family="Arial, sans-serif">Na</text>
+                <circle cx="80" cy="174" r="6" fill="#2563eb"/>
+                <text x="115" y="182" fill="#0f172a" font-size="20" font-weight="700" font-family="Arial, sans-serif">→ −1 e⁻ →</text>
+                <rect x="234" y="152" width="60" height="48" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+                <text x="264" y="183" text-anchor="middle" fill="#1e3a8a" font-size="22" font-weight="700" font-family="Arial, sans-serif">Na</text>
+                <text x="302" y="165" fill="#2563eb" font-size="17" font-weight="700" font-family="Arial, sans-serif">+</text>
+                <text x="350" y="176" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="700" font-family="Arial, sans-serif">2, 8</text>
+                <text x="350" y="194" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="700" font-family="Arial, sans-serif">Oktet (8)</text>
+                <!-- Atom Cl -> Cl- -->
+                <rect x="22" y="224" width="376" height="72" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+                <text x="44" y="266" fill="#166534" font-size="23" font-weight="700" font-family="Arial, sans-serif">Cl</text>
+                <circle cx="52" cy="240" r="4" fill="#16a34a"/><circle cx="64" cy="240" r="4" fill="#16a34a"/>
+                <circle cx="52" cy="279" r="4" fill="#16a34a"/><circle cx="64" cy="279" r="4" fill="#16a34a"/>
+                <circle cx="34" cy="253" r="4" fill="#16a34a"/><circle cx="34" cy="266" r="4" fill="#16a34a"/>
+                <circle cx="80" cy="259" r="4.5" fill="#16a34a"/>
+                <text x="115" y="266" fill="#0f172a" font-size="20" font-weight="700" font-family="Arial, sans-serif">→ +1 e⁻ →</text>
+                <rect x="234" y="232" width="60" height="56" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+                <text x="264" y="267" text-anchor="middle" fill="#166534" font-size="22" font-weight="700" font-family="Arial, sans-serif">Cl</text>
+                <circle cx="258" cy="242" r="4" fill="#16a34a"/><circle cx="270" cy="242" r="4" fill="#16a34a"/>
+                <circle cx="258" cy="278" r="4" fill="#16a34a"/><circle cx="270" cy="278" r="4" fill="#16a34a"/>
+                <circle cx="244" cy="254" r="4" fill="#16a34a"/><circle cx="244" cy="266" r="4" fill="#16a34a"/>
+                <circle cx="284" cy="254" r="4" fill="#16a34a"/><circle cx="284" cy="266" r="4" fill="#dc2626"/>
+                <text x="302" y="246" fill="#dc2626" font-size="16" font-weight="700" font-family="Arial, sans-serif">−</text>
+                <text x="350" y="256" text-anchor="middle" fill="#166534" font-size="13" font-weight="700" font-family="Arial, sans-serif">2, 8, 8</text>
+                <text x="350" y="274" text-anchor="middle" fill="#166534" font-size="13" font-weight="700" font-family="Arial, sans-serif">Oktet (8)</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hal 2 -->
+        <article class="subpage" data-subpage="1" hidden>
+          <div class="theory-grid">
+            <div class="theory-card">
+              <span class="tag-pill">Teori 2 • Serah Terima Elektron</span>
+              <h2 class="section-heading">Ikatan Ion dan Sifat Kristal Ionik</h2>
+              <p class="body-text">Ikatan ion terbentuk melalui <strong>serah terima elektron</strong> dari atom logam (membentuk kation bermuatan positif) ke atom nonlogam (membentuk anion bermuatan negatif).</p>
+              <ul class="clean-list">
+                <li><strong>Gaya elektrostatik kuat:</strong> ion berlawanan muatan tersusun membentuk kisi kristal teratur sehingga bertitik leleh tinggi.</li>
+                <li><strong>Rapuh saat ditempa:</strong> pergeseran lapisan kisi membuat ion sejenis berhadapan, menimbulkan tolak-menolak hingga pecah.</li>
+                <li><strong>Daya hantar listrik:</strong> padatan tidak menghantarkan listrik (ion terkunci), tetapi <strong>lelehan atau larutan</strong> menghantarkan karena ion bebas bergerak.</li>
+              </ul>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 420 320" width="100%" height="100%" role="img" aria-label="Diagram pembentukan NaCl dan kerapuhan kisi ionik">
+                <rect x="6" y="6" width="408" height="308" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="210" y="34" text-anchor="middle" fill="#0f172a" font-size="17" font-weight="700" font-family="Arial, sans-serif">Pembentukan NaCl &amp; Uji Tempa Kristal</text>
+                <!-- Transfer e- -->
+                <rect x="20" y="48" width="380" height="92" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+                <circle cx="96" cy="96" r="28" fill="#2563eb"/>
+                <text x="96" y="102" text-anchor="middle" fill="#fff" font-size="18" font-weight="700" font-family="Arial, sans-serif">Na</text>
+                <circle cx="132" cy="96" r="6" fill="#f59e0b"/>
+                <path d="M 140 90 Q 210 50 282 88" fill="none" stroke="#f59e0b" stroke-width="4"/>
+                <polygon points="282,88 270,79 273,93" fill="#f59e0b"/>
+                <text x="210" y="64" text-anchor="middle" fill="#b45309" font-size="13" font-weight="700" font-family="Arial, sans-serif">transfer 1 e⁻</text>
+                <circle cx="318" cy="96" r="32" fill="#16a34a"/>
+                <text x="318" y="102" text-anchor="middle" fill="#fff" font-size="18" font-weight="700" font-family="Arial, sans-serif">Cl</text>
+                <!-- Sebelum vs Sesudah tempa -->
+                <text x="110" y="166" text-anchor="middle" fill="#334155" font-size="14" font-weight="700" font-family="Arial, sans-serif">Kisi Utuh (Tarik-menarik)</text>
+                <circle cx="72" cy="204" r="20" fill="#2563eb"/><text x="72" y="210" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">+</text>
+                <circle cx="114" cy="204" r="20" fill="#16a34a"/><text x="114" y="210" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">−</text>
+                <circle cx="156" cy="204" r="20" fill="#2563eb"/><text x="156" y="210" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">+</text>
+                <circle cx="72" cy="248" r="20" fill="#16a34a"/><text x="72" y="254" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">−</text>
+                <circle cx="114" cy="248" r="20" fill="#2563eb"/><text x="114" y="254" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">+</text>
+                <circle cx="156" cy="248" r="20" fill="#16a34a"/><text x="156" y="254" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">−</text>
+                <text x="210" y="232" text-anchor="middle" fill="#b91c1c" font-size="22" font-weight="700">⇒</text>
+                <text x="310" y="166" text-anchor="middle" fill="#b91c1c" font-size="14" font-weight="700" font-family="Arial, sans-serif">Digeser (Tolak-menolak → Pecah)</text>
+                <circle cx="290" cy="202" r="20" fill="#2563eb"/><text x="290" y="208" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">+</text>
+                <circle cx="332" cy="202" r="20" fill="#16a34a"/><text x="332" y="208" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">−</text>
+                <circle cx="374" cy="202" r="20" fill="#2563eb"/><text x="374" y="208" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">+</text>
+                <line x1="230" y1="229" x2="394" y2="229" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+                <circle cx="248" cy="256" r="20" fill="#16a34a"/><text x="248" y="262" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">−</text>
+                <circle cx="290" cy="256" r="20" fill="#2563eb"/><text x="290" y="262" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">+</text>
+                <circle cx="332" cy="256" r="20" fill="#16a34a"/><text x="332" y="262" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">−</text>
+                <text x="310" y="296" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="700" font-family="Arial, sans-serif">Muatan sejenis (+/+ dan −/−) berhadapan</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hal 3 -->
+        <article class="subpage" data-subpage="2" hidden>
+          <div class="theory-grid">
+            <div class="theory-card">
+              <span class="tag-pill">Teori 3 • Berbagi Pasangan Elektron</span>
+              <h2 class="section-heading">Kovalen Nonpolar, Polar, dan Koordinasi</h2>
+              <p class="body-text">Atom nonlogam mencapai oktet/duplet dengan <strong>berbagi pasangan elektron</strong> (tunggal, rangkap dua, atau rangkap tiga).</p>
+              <ul class="clean-list">
+                <li><strong>Nonpolar (μ = 0):</strong> elektron dibagi merata (mis. H₂, Cl₂, O₂, N₂), atau ikatan polar yang saling meniadakan akibat bentuk <strong>simetris</strong> (mis. <strong>CO₂</strong> linear).</li>
+                <li><strong>Polar (μ ≠ 0):</strong> selisih keelektronegatifan (ΔEN) dan bentuk asimetris menarik awan elektron lebih kuat ke atom elektronegatif (δ⁻), mis. <strong>HCl</strong>, <strong>H₂O</strong>, <strong>NH₃</strong>.</li>
+                <li><strong>Koordinasi (→):</strong> pasangan elektron ikatan seluruhnya disumbangkan oleh <strong>satu atom donor PEB</strong> ke atom/ion akseptor berorbital kosong (mis. <strong>NH₄⁺</strong> dan <strong>H₃O⁺</strong>).</li>
+              </ul>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 420 320" width="100%" height="100%" role="img" aria-label="Diagram perbandingan CO2 nonpolar, H2O polar, dan NH4+ koordinasi">
+                <rect x="6" y="6" width="408" height="308" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+                <!-- CO2 -->
+                <rect x="20" y="20" width="380" height="82" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+                <text x="34" y="42" fill="#0f172a" font-size="14" font-weight="700" font-family="Arial, sans-serif">CO₂ (Linear, Simetris → μ = 0, Nonpolar)</text>
+                <circle cx="115" cy="72" r="18" fill="#e11d48"/><text x="115" y="78" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">O</text>
+                <line x1="134" y1="67" x2="188" y2="67" stroke="#334155" stroke-width="4"/><line x1="134" y1="77" x2="188" y2="77" stroke="#334155" stroke-width="4"/>
+                <circle cx="208" cy="72" r="19" fill="#334155"/><text x="208" y="78" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">C</text>
+                <line x1="228" y1="67" x2="282" y2="67" stroke="#334155" stroke-width="4"/><line x1="228" y1="77" x2="282" y2="77" stroke="#334155" stroke-width="4"/>
+                <circle cx="301" cy="72" r="18" fill="#e11d48"/><text x="301" y="78" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">O</text>
+                <text x="358" y="76" text-anchor="middle" fill="#0369a1" font-size="13" font-weight="700">←  → saling hilang</text>
+                <!-- H2O -->
+                <rect x="20" y="116" width="380" height="88" rx="10" fill="#fce7f3" stroke="#f9a8d4"/>
+                <text x="34" y="138" fill="#9d174d" font-size="14" font-weight="700" font-family="Arial, sans-serif">H₂O (Bengkok ~104,5° → μ ≠ 0, Polar)</text>
+                <ellipse cx="210" cy="168" rx="92" ry="28" fill="#0ea5e9" fill-opacity="0.16" stroke="#0284c7" stroke-dasharray="4 3"/>
+                <line x1="210" y1="158" x2="152" y2="184" stroke="#334155" stroke-width="5"/>
+                <line x1="210" y1="158" x2="268" y2="184" stroke="#334155" stroke-width="5"/>
+                <circle cx="210" cy="158" r="18" fill="#e11d48"/><text x="210" y="164" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">O</text>
+                <circle cx="152" cy="184" r="13" fill="#e2e8f0" stroke="#475569"/><text x="152" y="189" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="700">H</text>
+                <circle cx="268" cy="184" r="13" fill="#e2e8f0" stroke="#475569"/><text x="268" y="189" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="700">H</text>
+                <text x="242" y="156" fill="#be123c" font-size="14" font-weight="700">δ⁻</text>
+                <text x="122" y="191" fill="#0369a1" font-size="14" font-weight="700">δ⁺</text>
+                <text x="292" y="191" fill="#0369a1" font-size="14" font-weight="700">δ⁺</text>
+                <!-- NH4+ -->
+                <rect x="20" y="218" width="380" height="86" rx="10" fill="#dcfce7" stroke="#86efac"/>
+                <text x="34" y="240" fill="#166534" font-size="14" font-weight="700" font-family="Arial, sans-serif">NH₄⁺ (Ikatan Kovalen Koordinasi: N → H⁺)</text>
+                <circle cx="164" cy="272" r="20" fill="#2563eb"/><text x="164" y="278" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">N</text>
+                <circle cx="110" cy="272" r="13" fill="#e2e8f0" stroke="#475569"/><text x="110" y="277" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="700">H</text>
+                <line x1="123" y1="272" x2="144" y2="272" stroke="#334155" stroke-width="4"/>
+                <line x1="184" y1="272" x2="246" y2="272" stroke="#15803d" stroke-width="5"/>
+                <polygon points="248,272 234,264 234,280" fill="#15803d"/>
+                <circle cx="268" cy="272" r="15" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="268" y="277" text-anchor="middle" fill="#92400e" font-size="12" font-weight="700">H⁺</text>
+                <text x="344" y="268" text-anchor="middle" fill="#166534" font-size="12" font-weight="700">PEB N disumbangkan</text>
+                <text x="344" y="286" text-anchor="middle" fill="#166534" font-size="12" font-weight="700">penuh ke H⁺</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hal 4 -->
+        <article class="subpage" data-subpage="3" hidden>
+          <div class="theory-grid">
+            <div class="theory-card">
+              <span class="tag-pill">Teori 4 • Lautan Elektron</span>
+              <h2 class="section-heading">Ikatan Logam dan Sifat Fisik Logam</h2>
+              <p class="body-text">Pada logam, elektron valensi terlepas dari satu atom tertentu dan bergerak bebas di antara kisi kation logam membentuk <strong>lautan elektron terdelokalisasi</strong>.</p>
+              <ul class="clean-list">
+                <li><strong>Dapat ditempa (lentur):</strong> saat lapisan kation digeser, lautan elektron segera menyesuaikan sehingga kation tidak langsung tolak-menolak.</li>
+                <li><strong>Konduktor listrik &amp; panas:</strong> elektron bebas mudah mengalir terarah ketika diberi beda potensial (tegangan).</li>
+                <li><strong>Kerapatan elektron bebas:</strong> makin banyak e⁻ valensi (Na: 1, Mg: 2, Al: 3), makin kuat ikatan logam dan makin tinggi titik lelehnya.</li>
+              </ul>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 420 320" width="100%" height="100%" role="img" aria-label="Diagram model lautan elektron pada ikatan logam">
+                <rect x="6" y="6" width="408" height="308" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="210" y="34" text-anchor="middle" fill="#0f172a" font-size="17" font-weight="700" font-family="Arial, sans-serif">Lautan Elektron &amp; Pergeseran Lentur Logam</text>
+                <rect x="28" y="54" width="364" height="148" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+                <!-- Kation grid -->
+                <circle cx="88" cy="100" r="24" fill="#d97706"/><text x="88" y="106" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Mg²⁺</text>
+                <circle cx="170" cy="100" r="24" fill="#d97706"/><text x="170" y="106" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Mg²⁺</text>
+                <circle cx="252" cy="100" r="24" fill="#d97706"/><text x="252" y="106" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Mg²⁺</text>
+                <circle cx="334" cy="100" r="24" fill="#d97706"/><text x="334" y="106" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Mg²⁺</text>
+                <circle cx="108" cy="158" r="24" fill="#b45309"/><text x="108" y="164" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Mg²⁺</text>
+                <circle cx="190" cy="158" r="24" fill="#b45309"/><text x="190" y="164" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Mg²⁺</text>
+                <circle cx="272" cy="158" r="24" fill="#b45309"/><text x="272" y="164" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Mg²⁺</text>
+                <circle cx="354" cy="158" r="24" fill="#b45309"/><text x="354" y="164" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Mg²⁺</text>
+                <!-- Elektron bebas -->
+                <circle cx="52" cy="80" r="6" fill="#0284c7"/><circle cx="130" cy="74" r="6" fill="#0284c7"/>
+                <circle cx="212" cy="78" r="6" fill="#0284c7"/><circle cx="294" cy="74" r="6" fill="#0284c7"/>
+                <circle cx="62" cy="138" r="6" fill="#0284c7"/><circle cx="144" cy="130" r="6" fill="#0284c7"/>
+                <circle cx="228" cy="132" r="6" fill="#0284c7"/><circle cx="312" cy="128" r="6" fill="#0284c7"/>
+                <circle cx="148" cy="186" r="6" fill="#0284c7"/><circle cx="232" cy="188" r="6" fill="#0284c7"/>
+                <circle cx="316" cy="186" r="6" fill="#0284c7"/>
+                <!-- Perbandingan tabel ringkas -->
+                <rect x="28" y="216" width="114" height="80" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+                <text x="85" y="242" text-anchor="middle" fill="#92400e" font-size="16" font-weight="700">Na</text>
+                <text x="85" y="264" text-anchor="middle" fill="#78350f" font-size="13" font-weight="600">1 e⁻ bebas/atom</text>
+                <text x="85" y="284" text-anchor="middle" fill="#78350f" font-size="12">TL: 98 °C</text>
+                <rect x="153" y="216" width="114" height="80" rx="10" fill="#fde68a" stroke="#d97706"/>
+                <text x="210" y="242" text-anchor="middle" fill="#92400e" font-size="16" font-weight="700">Mg</text>
+                <text x="210" y="264" text-anchor="middle" fill="#78350f" font-size="13" font-weight="600">2 e⁻ bebas/atom</text>
+                <text x="210" y="284" text-anchor="middle" fill="#78350f" font-size="12">TL: 650 °C</text>
+                <rect x="278" y="216" width="114" height="80" rx="10" fill="#fcd34d" stroke="#b45309"/>
+                <text x="335" y="242" text-anchor="middle" fill="#78350f" font-size="16" font-weight="700">Al</text>
+                <text x="335" y="264" text-anchor="middle" fill="#78350f" font-size="13" font-weight="600">3 e⁻ bebas/atom</text>
+                <text x="335" y="284" text-anchor="middle" fill="#78350f" font-size="12">TL: 660 °C</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hal 5: Panduan & Prosedur -->
+        <article class="subpage" data-subpage="4" hidden>
+          <div class="procedure-grid">
+            <div class="proc-card">
+              <span class="tag-pill">Prosedur Percobaan</span>
+              <h2 class="section-heading">Langkah Eksplorasi di Ruang Simulasi</h2>
+              <ol class="step-list">
+                <li><strong>Mode 1 — Lewis &amp; Oktet/Duplet:</strong> pilih atom (mis. H, Na, O, Cl), atur elektron valensi dengan tombol <strong>−/+</strong> atau geser/ketuk titik elektron di 4 sisi hingga mencapai Duplet atau Oktet, lalu klik <strong>Catat ke LKPD</strong>.</li>
+                <li><strong>Mode 2 — Ikatan Ion:</strong> pilih NaCl, MgO, atau MgCl₂. Klik <strong>Jalankan / Uji</strong> untuk serah terima elektron, bandingkan wujud <strong>Padatan</strong> vs <strong>Lelehan/Larutan</strong>, lalu naikkan <strong>Gaya Tempa</strong> untuk mengamati sifat rapuh kristal.</li>
+                <li><strong>Mode 3 — Ikatan Kovalen:</strong> uji minimal 1 molekul nonpolar (mis. CO₂), 1 polar (mis. H₂O), dan 1 koordinasi (NH₄⁺ atau H₃O⁺). Ubah jarak inti, slider ΔEN, dan hubungkan donor PEB ke akseptor H⁺.</li>
+                <li><strong>Mode 4 — Ikatan Logam:</strong> bandingkan Na, Mg, dan Al. Atur <strong>Tegangan Listrik</strong>, <strong>Gaya Tempa</strong>, serta <strong>Suhu Kisi</strong> hingga melewati titik leleh.</li>
+                <li><strong>LKPD &amp; Evaluasi:</strong> jawab pertanyaan refleksi, kerjakan 5 soal evaluasi, lalu unduh laporan lengkap berformat <strong>Microsoft Word (.doc)</strong>.</li>
+              </ol>
+            </div>
+            <div class="tips-card">
+              <h3 class="mini-heading">Navigasi Sentuh &amp; Layar Besar</h3>
+              <ul class="clean-list compact">
+                <li>Gunakan tombol <strong>−</strong> dan <strong>+</strong> di samping slider untuk perubahan presisi dengan jari atau stylus.</li>
+                <li>Pada objek elektron/donor koordinasi, kamu dapat <strong>menyeret langsung</strong> atau memakai cara <strong>ketuk pilih → ketuk tujuan</strong>.</li>
+                <li>Seluruh langkah di bilah bawah dapat dibuka ulang kapan saja <strong>tanpa menghapus</strong> data pengamatan yang sudah dicatat.</li>
+              </ul>
+              <div class="tips-cta">
+                <button type="button" class="btn-primary btn-block" data-goto-step="simulasi">Masuk ke Simulasi Sekarang</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="subpage-nav">
+          <button type="button" class="btn-secondary" data-page-prev>Halaman Sebelumnya</button>
+          <span class="page-indicator" data-page-indicator>Halaman 1 dari 5</span>
+          <button type="button" class="btn-primary" data-page-next>Halaman Selanjutnya</button>
+        </div>
+      </section>
+
+      <!-- LAYAR 3: SIMULASI INTERAKTIF (TEMPLATE A: SPLIT 70/30) -->
+      <section class="screen screen-single" data-screen="simulasi" hidden aria-label="Ruang Simulasi Interaktif">
+        <div class="sim-workspace">
+          <!-- KIRI (~70%): CANVAS HIDPI BESAR -->
+          <div class="sim-canvas-panel">
+            <div class="canvas-frame">
+              <canvas id="sim-canvas" aria-label="Kanvas simulasi ikatan kimia interaktif"></canvas>
+              <div id="sim-readout" class="canvas-readout" aria-live="polite"></div>
+              <div id="sim-interaction-hint" class="canvas-hint">Ketuk atau seret elemen interaktif di kanvas</div>
+              <div id="sim-toast" class="canvas-toast" hidden role="status" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- KANAN (~30%): PANEL KONTROL TERTATA RAPI (4 BLOK) -->
+          <aside class="sim-control-panel" aria-label="Panel Kontrol Simulasi">
+            <div class="control-group">
+              <h2 class="control-group-title">1. Mode &amp; Skenario</h2>
+              <div class="mode-tabs" role="tablist" aria-label="Pilih mode simulasi">
+                <button type="button" role="tab" class="mode-tab is-active" data-sim-mode="lewis" aria-selected="true">Lewis</button>
+                <button type="button" role="tab" class="mode-tab" data-sim-mode="ion" aria-selected="false">Ion</button>
+                <button type="button" role="tab" class="mode-tab" data-sim-mode="kovalen" aria-selected="false">Kovalen</button>
+                <button type="button" role="tab" class="mode-tab" data-sim-mode="logam" aria-selected="false">Logam</button>
+              </div>
+              <div id="sim-scenarios" class="scenario-area"></div>
+            </div>
+
+            <div class="control-group">
+              <h2 class="control-group-title">2. Variabel Interaktif</h2>
+              <div id="sim-controls" class="controls-area"></div>
+            </div>
+
+            <div id="sim-feedback" class="feedback-box" aria-live="polite">
+              Pilih atom atau senyawa untuk mulai bereksperimen.
+            </div>
+
+            <div class="action-bar">
+              <button id="btn-sim-run" type="button" class="btn-primary">Jalankan / Uji</button>
+              <button id="btn-sim-record" type="button" class="btn-success">Catat ke LKPD</button>
+              <button id="btn-sim-reset" type="button" class="btn-danger-outline">Reset</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- LAYAR 4: LKPD & EVALUASI (6 SUB-HALAMAN BERPAGINASI) -->
+      <section class="screen" data-screen="lkpd" hidden aria-label="LKPD dan Evaluasi">
+        <!-- Hal 1: Tabel Pengamatan -->
+        <article class="subpage" data-subpage="0">
+          <div class="lkpd-panel">
+            <div class="lkpd-top-row">
+              <div>
+                <h2 class="section-heading tight">Tabel Pengamatan Eksperimen</h2>
+                <span id="lkpd-obs-count" class="muted-label">0 data tercatat</span>
+              </div>
+              <div class="identity-inline">
+                <label class="inline-field"><span>Nama (opsional)</span><input id="lkpd-student-name" type="text" maxlength="60" placeholder="Nama murid"></label>
+                <label class="inline-field"><span>Kelompok</span><input id="lkpd-group-name" type="text" maxlength="40" placeholder="Kelompok / tim"></label>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="obs-table">
+                <thead id="lkpd-table-head"></thead>
+                <tbody id="lkpd-table-body"></tbody>
+              </table>
+            </div>
+            <div class="table-footer-bar">
+              <div class="table-pager">
+                <button id="lkpd-obs-prev" type="button" class="btn-small">Baris Prev</button>
+                <span id="lkpd-obs-info" class="muted-label">Baris 0 dari 0</span>
+                <button id="lkpd-obs-next" type="button" class="btn-small">Baris Next</button>
+              </div>
+              <div class="table-actions">
+                <button id="btn-lkpd-clear-obs" type="button" class="btn-danger-outline btn-small">Hapus Semua Data</button>
+                <button type="button" class="btn-primary btn-small" data-goto-step="simulasi">+ Tambah dari Simulasi</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hal 2: Pertanyaan Analisis & Refleksi -->
+        <article class="subpage" data-subpage="1" hidden>
+          <div class="lkpd-panel">
+            <div class="lkpd-top-row">
+              <h2 class="section-heading tight">Pertanyaan Analisis &amp; Refleksi</h2>
+              <div class="export-row">
+                <span id="lkpd-export-status" class="status-note" aria-live="polite"></span>
+                <button id="btn-export-doc" type="button" class="btn-success">Unduh LKPD (.doc)</button>
+              </div>
+            </div>
+            <div id="lkpd-reflections" class="reflection-grid"></div>
+          </div>
+        </article>
+
+        <!-- Hal 3: Evaluasi Soal 1-2 -->
+        <article class="subpage" data-subpage="2" hidden>
+          <div class="lkpd-panel">
+            <h2 class="section-heading tight">Evaluasi Penerapan (Soal 1–2 dari 5)</h2>
+            <div id="quiz-group-1" class="quiz-pair"></div>
+          </div>
+        </article>
+
+        <!-- Hal 4: Evaluasi Soal 3-4 -->
+        <article class="subpage" data-subpage="3" hidden>
+          <div class="lkpd-panel">
+            <h2 class="section-heading tight">Evaluasi Penerapan (Soal 3–4 dari 5)</h2>
+            <div id="quiz-group-2" class="quiz-pair"></div>
+          </div>
+        </article>
+
+        <!-- Hal 5: Evaluasi Soal 5 -->
+        <article class="subpage" data-subpage="4" hidden>
+          <div class="lkpd-panel">
+            <h2 class="section-heading tight">Evaluasi Penerapan (Soal 5 dari 5)</h2>
+            <div id="quiz-group-3" class="quiz-single"></div>
+          </div>
+        </article>
+
+        <!-- Hal 6: Ringkasan Skor & Ekspor -->
+        <article class="subpage" data-subpage="5" hidden>
+          <div id="quiz-summary-panel" class="summary-panel">
+            <div class="summary-hero">
+              <span class="tag-pill">Hasil Evaluasi</span>
+              <h2 id="quiz-score-text" class="summary-score">Skor: 0 / 100</h2>
+              <p id="quiz-detail-text" class="summary-detail">Selesaikan 5 soal evaluasi pada halaman sebelumnya untuk melihat analisis lengkap.</p>
+              <div class="summary-actions">
+                <button id="btn-quiz-reset" type="button" class="btn-secondary">Ulangi Evaluasi</button>
+                <button id="btn-export-doc-final" type="button" class="btn-success">Unduh LKPD (.doc)</button>
+              </div>
+              <span id="lkpd-export-status-final" class="status-note" aria-live="polite"></span>
+            </div>
+            <div id="quiz-breakdown" class="summary-breakdown"></div>
+          </div>
+        </article>
+
+        <div class="subpage-nav">
+          <button type="button" class="btn-secondary" data-page-prev>Halaman Sebelumnya</button>
+          <span class="page-indicator" data-page-indicator>Halaman 1 dari 6</span>
+          <button type="button" class="btn-primary" data-page-next>Halaman Selanjutnya</button>
+        </div>
+      </section>
+
+      <!-- LAYAR 5: HALAMAN AKHIR / IDENTITAS KREATOR -->
+      <section class="screen screen-single" data-screen="kreator" hidden aria-label="Identitas Kreator dan Kredit">
+        <div class="creator-layout">
+          <div class="creator-card">
+            <span class="tag-pill">Identitas Kreator</span>
+            <h2 class="creator-name">Wahyudi</h2>
+            <p class="creator-org">UPT SMAN 1 Balongpanggang<br>Gresik, Jawa Timur</p>
+            <p class="creator-desc">Pengembang media Laboratorium Maya <strong>Ikatan Kimia: Ion, Kovalen, dan Logam</strong> yang dirancang khusus untuk pembelajaran interaktif berasio 16:9 pada layar sentuh kelas maupun perangkat belajar mandiri secara luring (offline).</p>
+          </div>
+          <div class="credits-card">
+            <h3 class="mini-heading">Kredit Aset &amp; Sumber Konsep</h3>
+            <ul class="clean-list">
+              <li><strong>Aset Visual:</strong> Seluruh ilustrasi SVG vektor dan animasi HTML5 Canvas HiDPI dibuat secara programatis langsung di dalam aplikasi (bebas hak cipta pihak ketiga dan tanpa gambar buatan AI).</li>
+              <li><strong>Aset Audio:</strong> Efek suara interaktif dihasilkan secara sintetis dan luring melalui Web Audio API standar peramban (0 KB file eksternal).</li>
+              <li><strong>Acuan Substansi:</strong> Konsep kaidah oktet/duplet, struktur Lewis, skala keelektronegatifan Pauling dasar, kepolaran molekul, ikatan kovalen koordinasi, serta model lautan elektron logam merujuk pada buku teks Kimia umum.</li>
+              <li><strong>Kompatibilitas:</strong> 100% offline, tanpa pelacak, tanpa iklan, serta mendukung penyimpanan laporan eksperimen ke format dokumen Microsoft Word (<code>.doc</code>).</li>
+            </ul>
+            <div class="creator-actions">
+              <button type="button" class="btn-secondary" data-goto-step="cover">Kembali ke Laman Muka</button>
+              <button type="button" class="btn-primary" data-goto-step="simulasi">Buka Simulasi</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="stage-footer">
+      <button id="btn-footer-prev" type="button" class="btn-nav-edge">← Langkah Sebelumnya</button>
+      <nav class="step-nav-pills" aria-label="Navigasi langkah utama">
+        <button type="button" class="step-pill is-active" data-goto-step="cover">1. Muka</button>
+        <button type="button" class="step-pill" data-goto-step="panduan">2. Panduan</button>
+        <button type="button" class="step-pill" data-goto-step="simulasi">3. Simulasi</button>
+        <button type="button" class="step-pill" data-goto-step="lkpd">4. LKPD</button>
+        <button type="button" class="step-pill" data-goto-step="kreator">5. Kreator</button>
+      </nav>
+      <button id="btn-footer-next" type="button" class="btn-nav-edge">Langkah Berikutnya →</button>
+    </footer>
+
+    <!-- MODAL KONFIRMASI INLINE (TANPA ALERT / CONFIRM / PROMPT) -->
+    <div id="inline-modal" class="inline-modal" hidden role="dialog" aria-modal="true" aria-labelledby="inline-modal-message">
+      <div class="inline-modal-card">
+        <p id="inline-modal-message" class="inline-modal-msg">Konfirmasi tindakan?</p>
+        <div class="inline-modal-actions">
+          <button id="inline-modal-cancel" type="button" class="btn-secondary">Batal</button>
+          <button id="inline-modal-confirm" type="button" class="btn-danger">Ya, Lanjutkan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/audio.js"></script>
+  <script src="./js/app.js"></script>
+  <script src="./js/simulation.js"></script>
+  <script src="./js/lkpd-evaluasi.js"></script>
+</body>
+</html>
